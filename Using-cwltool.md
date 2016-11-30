@@ -2,7 +2,7 @@
 
 When using `cwltool` workflows and command-line tools (CLTs) can be preceded by configuration options (for more details, run `cwltool -h`). After the workflow of CLT, users have the option of specify the expected arguments or supply a JSON describing the input files and parameters. Conceptually,
 
-    cwltool [conf. options] workflow.cwl [--arg1 <value1> [--arg2 value2] | inputs.json]
+    cwltool [conf. options] workflow.cwl [--arg1 <value1> [...] | inputs.json]
 
 Realistically, users will almost always prefer to store their parameters and arguments in JSONs, so that no information is lost.
 
