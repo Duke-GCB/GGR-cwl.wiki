@@ -4,4 +4,10 @@ CWL workflows are decoupled and independent of the platform in which they are ru
 
 This wiki will walk you through the steps in order to run the pipelines used in the GGR project, using a [flavored version of cwltool](https://github.com/alexbarrera/cwltool) compatible with non cloud-based systems like HPC. 
 
+### GGR Worflows are written in draft-3 syntax
+Our group was an **early adopter of CWL** even before the first official release of the standard (`v1.0`). Around that time, `draft-3` was the latest edition, and that is why all the command line tools and workflows are written in `draft-3` syntax. 
+
+There are a lot of differences between the `draft-3` and `v1.0`, not only syntactic, that will require a more careful look before upgrading the workflows to `v1.0`.
+
+
 *TODO:TOC*
