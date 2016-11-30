@@ -22,4 +22,12 @@ In CWL, software dependencies can be specified in the `Requirements` or `Hints` 
 
 If you are using a cloud-based runner for CWL (e.g. Arvados), this hint can be used to pull the `dukegcb/macs2` Docker image and run a container with it. 
 
-If you are running CWL workflows in a non cloud-based system like a SLURM cluster, those programs have to be already installed and available (e.g. in the `$PATH`, more on this later).
+If you are running CWL workflows in a non cloud-based system like a SLURM cluster, those programs have to be already installed and available (e.g. in the `$PATH`, more on this later). The majority of the software used in these pipelines are well known and stablished programs, which are listed in the [[required software|Required software]] section. Additionally, there are a few in-house scripts that can be found in the [GGR-Docker project](https://github.com/alexbarrera/GGR-Docker). 
+
+    git clone https://github.com/alexbarrera/GGR-Docker.git
+    
+From this directory, the following files should be added to the `$PATH`:
+
+* _windowTrimmer.py_: python script that intends to crawl through bed files to filter out reads that are too concentrated within a specified base-pair window.
+* _overrepresented_sequence_extract.py_: python script that takes as input a fastqc report and outputs a fasta file of overrepresented/adapter sequences for their subsequent trimming.
+* _workflow-utils/bin/_: directory containing a miscellanea of executable bash scripts to compute basic shell commands.
