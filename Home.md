@@ -9,7 +9,9 @@ Our group was an **early adopter of CWL** even before the first official release
 
 There are a lot of differences between the `draft-3` and `v1.0`, not only syntactic, that will require a more careful look before upgrading the workflows to `v1.0`.
 
-***
+## Table of Contents
 
-* [[0. Setting up the Environment|Setting up the Environment]]
+* [[0. Required Software|Required Software]]
+* [[1. Setting up the Environment|Setting up the Environment]]
+* [[2. Using cwltool|Using cwltool]]
 
