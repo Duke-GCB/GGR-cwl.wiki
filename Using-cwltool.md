@@ -22,7 +22,7 @@ which will produce JSON(s) with all the necessary arguments to run `cwltool` for
 
 For a complete list of workflows and subworkflows, see <https://github.com/Duke-GCB/GGR-cwl/blob/master/README.md>
 
-__Parallel processing__
+## Parallel processing
 At the time of writing this wiki, Toil is not ready for production to fully take advantage of the Slurm HPC cluster available at Duke GCB (more on this [[here|https://github.com/Duke-GCB/GGR-cwl/wiki/Setting-up-the-Environment#using-the-cwltool-in-a-slurm-cluster]]).
 
 A suboptimal solution is to run multiple `cwltool` instances in parallel instead. This means that instead of relying in a CWL runner that can work directly with the HPC scheduler (as Toil does), multiple individual `cwltool` commands will be run. The main problem with this solution is that each job will have to request the memory and threads needed to run the most computationally intensive tool of the workflow. Regardless of the individual requirements of each tool, the job will allocate the same memory and threads.
