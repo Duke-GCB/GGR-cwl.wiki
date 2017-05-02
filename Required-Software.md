@@ -17,3 +17,4 @@
 - subread >=1.4.6-p4
 - R >=3.2.0
 - phantompeakqualtools ==1.10.1
+- node.js >=4.3.1
