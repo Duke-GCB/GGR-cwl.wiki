@@ -28,6 +28,6 @@ If you are running CWL workflows in a non cloud-based system like a SLURM cluste
     
 From this directory, the following files should be added to the `$PATH`:
 
-* _windowTrimmer.py_: python script that intends to crawl through bed files to filter out reads that are too concentrated within a specified base-pair window.
-* _overrepresented_sequence_extract.py_: python script that takes as input a fastqc report and outputs a fasta file of overrepresented/adapter sequences for their subsequent trimming.
+* _windowtrimmer/src/windowTrimmer.py_: python script that intends to crawl through bed files to filter out reads that are too concentrated within a specified base-pair window.
+* _overrepresented_sequence_extract/src/overrepresented_sequence_extract.py_: python script that takes as input a fastqc report and outputs a fasta file of overrepresented/adapter sequences for their subsequent trimming.
 * _workflow-utils/bin/_: directory containing a miscellanea of executable bash scripts to compute basic shell commands.
