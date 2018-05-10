@@ -5,7 +5,7 @@ CWL workflows are decoupled and independent of the platform in which they are ru
 This wiki will walk you through the steps in order to run the pipelines used in the GGR project, using [cwltool](https://github.com/common-workflow-language/cwltool). 
 
 ### GGR Worflows are now written in v1.0 syntax
-Our group was an early adopter of CWL even before the first official release of the standard (`v1.0`). Around that time, `draft-3` was the latest edition, and that is why all the command line tools and workflows were originally written in `draft-3` syntax. The pipelines have now been translated and adapted to **`v1.0`** syntax.
+Our group was an early adopter of CWL even before the first official release of the standard (`v1.0`). Around that time, `draft-3` was the latest edition, and that is why all the command line tools and workflows were originally written and can still be found in `draft-3` syntax. The pipelines have now been translated and adapted to **`v1.0`** syntax, and we don't plan to maintain and update the `draft-3` versions.
 
 ## Table of Contents
 
