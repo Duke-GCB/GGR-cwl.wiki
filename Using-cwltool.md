@@ -17,9 +17,8 @@ Here is an example with real data associated with the GGR project:
 
 which will produce JSON(s) with all the necessary arguments to run `cwltool` for each pipeline subtype:
 
-    out/chip_seq_Lerchter_3153_160217A3-se-narrow-with-control.json
-    out/chip_seq_Lerchter_3153_160217A3-se-broad-with-control.json
-
+    out/chip_seq_Lerchter_3153_160217A3-se-with-control.json
+ 
 For a complete list of workflows and subworkflows, see <https://github.com/Duke-GCB/GGR-cwl/blob/master/README.md>
 
 ## Parallel processing
@@ -40,8 +39,8 @@ Running `cwltool` with Docker is convenient and easy, it will automatically down
       --tmpdir-prefix tmpdirs/tmp \
       --tmp-outdir-prefix tmpdirs/tmp-out \
       --outdir out \
-      /path/to/GGR-cwl/ChIP-seq_pipeline/pipeline-se-narrow-with-control.cwl \
-      out/chip_seq_Lerchter_3153_160217A3-se-narrow-with-control.json
+      /path/to/GGR-cwl/ChIP-seq_pipeline/v1.0/pipeline-se-with-control.cwl \
+      out/chip_seq_Lerchter_3153_160217A3-se-with-control.json
 
 But keep in mind that running `cwltool` like this will put all the computational stress in the machine running docker. Nonetheless, it is a good way to check that your CWL files run successfully on small sample files.
 
@@ -60,8 +59,8 @@ The `no-container` keyword will make `cwltool` to avoid Docker directives. Each 
       --tmpdir-prefix tmpdirs/tmp \
       --tmp-outdir-prefix tmpdirs/tmp-out \
       --outdir out \
-      /path/to/GGR-cwl/ChIP-seq_pipeline/pipeline-se-narrow-with-control.cwl \
-      out/chip_seq_Lerchter_3153_160217A3-se-narrow-with-control.json
+      /path/to/GGR-cwl/ChIP-seq_pipeline/pipeline-se-with-control.cwl \
+      out/chip_seq_Lerchter_3153_160217A3-se-with-control.json
 
 In the example above the `DISPLAY` variable has to be set so that `java --jar` applications trying to use graphical displays like X11 do not crash (e.g. FASTQC).
 
@@ -70,8 +69,7 @@ If the input JSON files were created with `--separate-json` option, it is easy t
 
     #!/bin/bash
     #SBATCH --job-name=cwl_chipseq
-    #SBATCH --output=logs/PROJECT123-se-narrow-with-control-%%a.out
-    #SBATCH --error=logs/PROJECT123-se-narrow-with-control-%%a.err
+    #SBATCH --output=logs/PROJECT123-se-with-control-%%a.out
     #SBATCH --mem=16000
     #SBATCH --cpus-per-task=16
     #SBATCH --array=0-100%20
